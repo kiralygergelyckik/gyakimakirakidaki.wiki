@@ -1,0 +1,1 @@
+Az almáspite nem finom, szóval lehet van valami régi szép róka csarakoro kamarapi
